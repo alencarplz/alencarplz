@@ -1,6 +1,4 @@
-<div align="center">
-
-<img src="./banner-pixel.png" alt="ALENCARPLZ Pixel Art Workstation Banner" width="100%" />
+<img src="banner.webp" alt="ALENCARPLZ Pixel Art Workstation Banner" width="100%" />
 
 <br />
 
