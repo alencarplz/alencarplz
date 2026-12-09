@@ -19,7 +19,7 @@
 ## 👨‍💻 Professional Summary
 
 - 🔬 **Research Assistant** at **LARIN** (*Smart Networks Laboratory*), focusing on intelligent networking systems, infrastructure, and applied research.
-- 🎓 **Co-Founder & Director** of **Compile**, an academic computing community at **IFPB** dedicated to mentoring, technical development, and collaboration across all student semesters.
+- 🎓 **Co-Founder & Director** of **Compiled**, an academic computing community at **IFPB** dedicated to mentoring, technical development, and collaboration across all student semesters.
 - ☁️ **Cloud & DevOps Focus**: Actively pursuing professional **AWS certifications** to architect scalable, secure, and resilient cloud infrastructure.
 - 🛠️ **Core Competencies**: Infrastructure as Code (IaC), configuration management, scripting, and automation using **Python**, **Terraform**, **Ansible**, and core web technologies (**HTML**).
 
