@@ -4,7 +4,7 @@
 
 # Pedro Lucas Alencar Mendes (`@alencarplz`)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Computer+Networks+%26+Cloud+Systems;Research+Assistant+at+LARIN;Co-Founder+%26+Director+of+Compile+(IFPB);AWS+Certifications+Candidate+%7C+IaC+%26+DevOps)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Computer+Networks+%26+Cloud+Systems;Research+Assistant+at+LARIN;Co-Founder+%26+Director+of+Compiled+(IFPB);AWS+Certifications+Candidate+%7C+IaC+%26+DevOps)](https://git.io/typing-svg)
 
 <br />
 
